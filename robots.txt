@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://woohyeok-lab.github.io/gaonchamdeul-site/sitemap.xml
