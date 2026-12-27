@@ -974,7 +974,7 @@ body.locked{overflow:hidden}
           </span>
           <span class="purpose-copy">
             <span class="purpose-name">전체 보기</span>
-            <span class="purpose-desc">선물세트부터 견과바·새싹삼까지 한눈에</span>
+            <span class="purpose-desc">선물세트부터 견과바까지 한눈에</span>
           </span>
           <span class="purpose-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </button>
@@ -1350,8 +1350,8 @@ body.locked{overflow:hidden}
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">주력 상품</span>
-        <h2 class="section-title">선물세트부터 견과바,<br>새싹삼까지</h2>
-        <p class="section-desc">가온참뜰 선물세트와 견과바 세트, 흑미·현미 견과바 10개입, 새싹삼 100뿌리까지 한눈에 보실 수 있습니다. 오란다·견과바 제품의 식품유형은 기타가공품입니다.</p>
+        <h2 class="section-title">선물세트부터 견과바까지</h2>
+        <p class="section-desc">가온참뜰 선물세트와 견과바 세트, 흑미·현미 견과바 10개입을 한눈에 보실 수 있습니다. 오란다·견과바 제품의 식품유형은 기타가공품입니다.</p>
       </div>
 
       <div class="bulk-banner" role="note" aria-label="단체·전화 주문 안내">
@@ -1589,10 +1589,9 @@ body.locked{overflow:hidden}
     { key: 'all', label: '전체' },
     { key: 'daily', label: '일상 간식' },
     { key: 'gift', label: '선물세트' },
-    { key: 'nut', label: '견과바' },
-    { key: 'sprout', label: '새싹삼' }
+    { key: 'nut', label: '견과바' }
   ];
-  var CAT_LABELS = { gift: '선물세트', small: '실속 소포장', nut: '견과바', sprout: '새싹삼' };
+  var CAT_LABELS = { gift: '선물세트', small: '실속 소포장', nut: '견과바' };
   function inCat(p, key) {
     if (key === 'all') return true;
     if (key === 'daily') return p.cat === 'nut' || p.cat === 'small';
@@ -1754,20 +1753,6 @@ body.locked{overflow:hidden}
       caution: '오란다에는 밀가루가 들어있습니다.',
       note: '가격은 가온참뜰 선물세트 안내 기준입니다. 주문 및 문의는 전화 010-2639-0038로 받습니다.',
       keep: '실온보관 · 직사광선을 피해 서늘하고 습기 낮은 곳에 밀폐 보관하세요.'
-    },
-    {
-      id: 'sprout', cat: 'sprout', name: '새싹삼 100뿌리',
-      tag: '미니 · 소 · 중 100뿌리 중 선택', price: 25000, priceFrom: true, badge: '100뿌리 · 옵션 선택',
-      accent: '#5E7F55', photo: 'photo-sprout.webp', photoDetail: 'photo-sprout-detail.webp', detailAspect: '4/3',
-      photoAlt: '하얀 트레이에 담긴 가온참뜰 새싹삼 실물 사진',
-      options: [
-        { label: '미니 100뿌리', price: 25000 },
-        { label: '소 100뿌리', price: 30000 },
-        { label: '중 100뿌리', price: 50000 }
-      ],
-      brief: 'PLS(농약잔류검사)를 통과한 묘삼을 구입해 특허받은 시설하우스에서 30~40일 정도 키워 뿌리부터 줄기, 잎까지 통째로 먹는 웰빙채소입니다.',
-      spec: ['미니 100뿌리 · 25,000원', '소 100뿌리 · 30,000원', '중 100뿌리 · 50,000원', 'PLS 통과 묘삼 · 특허 시설하우스 재배'],
-      note: '옵션에 따라 가격이 다릅니다. 주문 및 문의는 전화 010-2639-0038로 받습니다.'
     },
     {
       id: 'heukmi', cat: 'nut', name: '흑미견과바 10개입',
